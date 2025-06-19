@@ -1,13 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Camera Management System
+
+A responsive frontend application that interfaces with a Camera Management API. The application allows users to manage cameras and view demographic analytics data collected by these cameras.
+
+## Features
+
+- **Camera List Page**: Paginated view of cameras with search and filtering capabilities
+- **Camera Detail Page**: Comprehensive view of camera information
+- **Camera Update Functionality**: Interface for updating camera details with validation
+- **Demographics Configuration**: Create or edit demographics configuration for cameras
+- **Demographics Results & Analytics**: Data visualization for demographic insights
 
 ## Getting Started
 
-First, run the development server:
+First, install the dependencies:
+
+```bash
+npm install
+```
+
+Then, run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
 # or
 pnpm dev
 # or
