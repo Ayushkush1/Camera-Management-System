@@ -1,6 +1,6 @@
 'use client';
 
-import { Fragment, useRef, useEffect } from 'react';
+import { useRef, useEffect } from 'react';
 import { XMarkIcon } from '@heroicons/react/24/outline';
 
 interface ModalProps {

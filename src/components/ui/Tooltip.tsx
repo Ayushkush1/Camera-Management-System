@@ -98,21 +98,7 @@ export default function Tooltip({
             window.removeEventListener('scroll', hideTooltip);
             window.removeEventListener('resize', calculatePosition);
         };
-    }, [isVisible]);
-
-    const tooltipClasses = {
-        top: 'mb-2',
-        bottom: 'mt-2',
-        left: 'mr-2',
-        right: 'ml-2'
-    };
-
-    const tooltipArrowClasses = {
-        top: 'bottom-0 -translate-x-1/2 left-1/2 border-l-8 border-r-8 border-t-8 border-l-transparent border-r-transparent border-t-gray-800',
-        bottom: 'top-0 -translate-x-1/2 left-1/2 border-l-8 border-r-8 border-b-8 border-l-transparent border-r-transparent border-b-gray-800',
-        left: 'right-0 -translate-y-1/2 top-1/2 border-t-8 border-b-8 border-l-8 border-t-transparent border-b-transparent border-l-gray-800',
-        right: 'left-0 -translate-y-1/2 top-1/2 border-t-8 border-b-8 border-r-8 border-t-transparent border-b-transparent border-r-gray-800'
-    };
+    }, [isVisible, hideTooltip, calculatePosition]);    // Tooltip positioning is now handled by inline styles instead of classes
 
     return (
         <div className="inline-block relative" onMouseEnter={showTooltip} onMouseLeave={hideTooltip}>

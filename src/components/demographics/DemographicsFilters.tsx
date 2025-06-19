@@ -34,7 +34,7 @@ export default function DemographicsFilters({
         if (filters.end_date && (!endDate || new Date(filters.end_date).getTime() !== endDate.getTime())) {
             setEndDate(new Date(filters.end_date));
         }
-    }, [filters.start_date, filters.end_date]);
+    }, [filters.start_date, filters.end_date, startDate, endDate]);
 
     const cameraOptions = [
         { value: '', label: 'Select a camera' },

@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { DemographicsResult, Age, Gender, Emotion, EthnicGroup } from '@/types';
+import { DemographicsResult } from '@/types';
 import {
     Chart as ChartJS,
     ArcElement,

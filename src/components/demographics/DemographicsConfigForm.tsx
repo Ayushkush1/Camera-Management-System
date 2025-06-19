@@ -1,6 +1,6 @@
 'use client';
 
-import { Camera, CreateDemographicsConfig, DemographicsConfig, UpdateDemographicsConfig } from '@/types';
+import { Camera, CreateDemographicsConfig, UpdateDemographicsConfig } from '@/types';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -29,13 +29,10 @@ type FormValues = z.infer<typeof demographicsConfigSchema>;
 
 export default function DemographicsConfigForm({ camera }: DemographicsConfigFormProps) {
     const queryClient = useQueryClient();
-    const existingConfig = camera.demographics_config;
-
-    const {
+    const existingConfig = camera.demographics_config; const {
         register,
         handleSubmit,
         formState: { errors },
-        reset,
     } = useForm<FormValues>({
         resolver: zodResolver(demographicsConfigSchema),
         defaultValues: existingConfig

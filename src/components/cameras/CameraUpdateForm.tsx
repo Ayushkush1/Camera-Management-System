@@ -33,15 +33,11 @@ export default function CameraUpdateForm({ camera }: CameraUpdateFormProps) {
     const [tags, setTags] = useState<string[]>(
         (camera.tags || []).map(tag => typeof tag === 'string' ? tag : tag.name)
     );
-    const [tagInput, setTagInput] = useState('');
-
-    // Initialize the form with current camera values
+    const [tagInput, setTagInput] = useState('');    // Initialize the form with current camera values
     const {
         register,
         handleSubmit,
         formState: { errors },
-        setError,
-        reset,
     } = useForm<FormValues>({
         resolver: zodResolver(updateCameraSchema),
         defaultValues: {
